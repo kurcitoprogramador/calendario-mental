@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/img/banner.webp" alt="Calendario Mental sobre la Pragmática sobre los diez días del año, impresa en Lima en 1584" width="100%">
+
 # Calendario Mental
 
 **¿Qué día de la semana cayó?** Entrenador para sacarlo de cabeza con cualquier fecha: te enseña el método del día ancla, te pone retos con cronómetro y te guarda los tiempos.
@@ -154,3 +156,7 @@ Los niveles son `base`, `medio` y `duro`. Los dos pedidos de retos aceptan un `s
 - Calcula todo con el calendario gregoriano, el de ahora, incluso para fechas muy antiguas.
 - En el link público, el analizador se equivoca con los años anteriores al 100.
 - El cronómetro en pantalla sigue corriendo después de que respondes. El tiempo que vale es el que queda en el historial.
+
+## La imagen del banner
+
+Es la primera página de la [Pragmática sobre los diez días del año](https://commons.wikimedia.org/wiki/File:Pragm%C3%A1ticaCalendarioFelipeII_1583-1584_P%C3%A1gina_1.jpg), de Felipe II, impresa en Lima por Antonio Ricardo en 1584. Es el primer impreso conocido de Sudamérica y servía para aplicar la reforma gregoriana: ese año se saltaron diez días. El ejemplar es de la John Carter Brown Library y está en dominio público. La saqué de Wikimedia Commons, la recorté y le cambié el color.
