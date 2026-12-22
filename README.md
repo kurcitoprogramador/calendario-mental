@@ -159,4 +159,4 @@ Los niveles son `base`, `medio` y `duro`. Los dos pedidos de retos aceptan un `s
 
 ## La imagen del banner
 
-Es la primera página de la [Pragmática sobre los diez días del año](https://commons.wikimedia.org/wiki/File:Pragm%C3%A1ticaCalendarioFelipeII_1583-1584_P%C3%A1gina_1.jpg), de Felipe II, impresa en Lima por Antonio Ricardo en 1584. Es el primer impreso conocido de Sudamérica y servía para aplicar la reforma gregoriana: ese año se saltaron diez días. El ejemplar es de la John Carter Brown Library y está en dominio público. La saqué de Wikimedia Commons, la recorté y le cambié el color.
+Es la primera página de la [Pragmática sobre los diez días del año](https://commons.wikimedia.org/wiki/File:Pragm%C3%A1ticaCalendarioFelipeII_1583-1584_P%C3%A1gina_1.jpg), de Felipe II, impresa en Lima por Antonio Ricardo en 1584. Es el primer impreso conocido de Sudamérica y servía para aplicar acá la reforma gregoriana: en el Perú, del 4 de octubre de 1584 se pasó de frente al 15. El ejemplar es de la John Carter Brown Library y está en dominio público. La saqué de Wikimedia Commons, la recorté y le cambié el color.
